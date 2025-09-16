@@ -1,0 +1,41 @@
+{
+  "productList": [
+    {
+      "productName": "Manogo",
+      "category": "Fruits",
+      "freshness": "Brand New",
+      "price": 1011,
+      "comment": "sweet ",
+      "date": "2023-12-29T18:30:00.000Z",
+      "id": 1
+    },
+    {
+      "productName": "Carot",
+      "category": "Vegitables",
+      "freshness": "Brand New",
+      "price": 60,
+      "comment": "Good",
+      "date": "2023-12-29T18:30:00.000Z",
+      "id": 3
+    },
+    {
+      "productName": "Del Lap Charger",
+      "category": "Electronics",
+      "freshness": "Second Hand",
+      "price": 1000,
+      "comment": "Better",
+      "date": "2023-12-30T18:30:00.000Z",
+      "id": 4
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "body": "some comment",
+      "postId": 1
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
